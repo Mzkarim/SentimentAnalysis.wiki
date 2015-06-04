@@ -47,7 +47,7 @@ First, transforming text by building a corpus, that is a collection of text docu
 
 ### Sentiment Analysis Result (1) : Polarity Approach
 
-1. Output of 
+1. Sentiment Analysis of "Ironman3 movie" twitter data : Polarity Approach 
    ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Final.jpeg?raw=true)
 
 2. Table Analysis
