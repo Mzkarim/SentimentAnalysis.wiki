@@ -2,6 +2,7 @@
 
 ### Introduction
 Micro blogging website tweeter have evolved to become a source of varied kind of information and playing an important role for sentiment analysis world-wide. According to statistics of twitter user (Twitter usage stats) more than  500 million tweets are tweeted everyday and this numbers are increasing . Analyzing tweets has applications in understanding how public sentiment is shaped, tracking public sentiment and polarization with respect to their views and issues and understanding the impact of tweets from various entities. 
+![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Final.jpeg?raw=true)
 
 Organizations in entertainment area like movie producers ,game developers uses twitter data for sentiment analysis most to understand how the public feels about their product something at a particular moment in time, and also to track how those opinions change over time. Sentiment analysis helps them to take decision about their future projects. Now a days  one challenge is to build technology to detect and summarize an overall sentiment.
 
