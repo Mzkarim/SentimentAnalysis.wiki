@@ -62,3 +62,5 @@ First, transforming text by building a corpus, that is a collection of text docu
 
 5.  Check the dataset with Str function 
        ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/strfunction.JPG?raw=true)
+### Sentiment Analysis of "Ironman Movie" twitter data : Most frequent word approach (Word Cloud)
+     ![](https://raw.githubusercontent.com/Mzkarim/SentimentAnalysis/56d87276a18970a6d85e484d7773b78d3498f0f6/Capstone%20Image%20files/Wordcloud.png)
