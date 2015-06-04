@@ -2,7 +2,6 @@
 
 ### Introduction
 Micro blogging website tweeter have evolved to become a source of varied kind of information and playing an important role for sentiment analysis world-wide. According to statistics of twitter user (Twitter usage stats) more than  500 million tweets are tweeted everyday and this numbers are increasing . Analyzing tweets has applications in understanding how public sentiment is shaped, tracking public sentiment and polarization with respect to their views and issues and understanding the impact of tweets from various entities. 
-![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Final.jpeg?raw=true)
 
 Organizations in entertainment area like movie producers ,game developers uses twitter data for sentiment analysis most to understand how the public feels about their product something at a particular moment in time, and also to track how those opinions change over time. Sentiment analysis helps them to take decision about their future projects. Now a days  one challenge is to build technology to detect and summarize an overall sentiment.
 
@@ -19,9 +18,11 @@ First we need to create an application at Twitter. To do that we got to https://
 
 Clicking on Create we´ll get redirected to a screen with all the OAuth setting of our new App. The application authentication pages look like following . 
 
-     ![Twitter Dev Account setup](9eb76207118449995bdeaf9ab56881f17367155a)
+     ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/1.jpg?raw=true)
+     ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/2.jpg?raw=true)
 
 For data analysis we use R . Accessing twitter data  in R requires to install some packages. First we installed these packages and then set up twitter API to work on r environment. To do so we need to write the following codes in R .
+      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/3.jpg?raw=true)
 
 We have to replace "our consumerkey" and "our consumersecret" with the data provided on our app page on Twitter.
 The command twitCred$handshake(cainfo=”cacert.pem”) will ask to go a certain URL and enter the PIN we receive on this page.
@@ -34,6 +35,7 @@ This makes twitteR get 2000 Tweets with the keyword #AgeOfUltron with only Engli
 
 ### Approach : 
 Our project involves the following steps ,
+      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/4.jpg?raw=true)
 
 ### Step 1: Data Collect
 Collect tweets from twitter related to "Avenger age of Ultron" movie. Install required packages in R and connect to all libraries. Set up Twitter API to work on R environment. 
@@ -45,3 +47,20 @@ Classify the text based on polarity. Learning method has been used here to class
 Get the score of negative and positive sentiment by performing “Sentiment scoring algorithm”. Here to get the result, “Breen’s Approach” has been considered. This method is called Lexicon which is nothing but word dictionary.
 ### Step 5: Text mining 
 First, transforming text by building a corpus, that is a collection of text documents. Pre-processing text includes removing stopwords, changing letters to lower case, removing punctuations and numbers. After that, stemming words t retrieves the root from, so that words look normal. TermDocumentMatrix function provides the frequency of terms in document and also importance of the words by using performing findAssocs function.
+
+### Sentiment Analysis Result (1) : Polarity Approach
+
+1. Output of 
+   ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Final.jpeg?raw=true)
+
+2. Table 
+     ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Capture.PNG?raw=true)
+
+3. Analysis Score
+      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Capture1.PNG?raw=true)
+
+4. Stop words list
+     ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/stopwords.JPG?raw=true)
+
+5.  Check the dataset with Str function 
+       https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/strfunction.JPG?raw=true
