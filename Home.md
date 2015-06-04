@@ -19,6 +19,7 @@ First we need to create an application at Twitter. To do that we got to https://
 Clicking on Create we´ll get redirected to a screen with all the OAuth setting of our new App. The application authentication pages look like following . 
 
      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/1.jpg?raw=true)
+
      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/2.jpg?raw=true)
 
 For data analysis we use R . Accessing twitter data  in R requires to install some packages. First we installed these packages and then set up twitter API to work on r environment. To do so we need to write the following codes in R .
@@ -36,7 +37,6 @@ This makes twitteR get 2000 Tweets with the keyword #AgeOfUltron with only Engli
 ### Approach : 
 Our project involves the following steps ,
       ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/4.jpg?raw=true)
-
 ### Step 1: Data Collect
 Collect tweets from twitter related to "Avenger age of Ultron" movie. Install required packages in R and connect to all libraries. Set up Twitter API to work on R environment. 
 ### Step 2: Preprocessing extract text 
@@ -53,7 +53,8 @@ First, transforming text by building a corpus, that is a collection of text docu
 1. Output of 
    ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Final.jpeg?raw=true)
 
-2. Table 
+2. Table Analysis
+
      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/Capture.PNG?raw=true)
 
 3. Analysis Score
@@ -63,4 +64,4 @@ First, transforming text by building a corpus, that is a collection of text docu
      ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/stopwords.JPG?raw=true)
 
 5.  Check the dataset with Str function 
-       https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/strfunction.JPG?raw=true
+       ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20Image%20files/strfunction.JPG?raw=true)
