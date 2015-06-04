@@ -17,11 +17,9 @@ We can't directly pull tweets from the twitter. To do so twitter comes with  OAu
 First we need to create an application at Twitter. To do that we got to https://dev.twitter.com/  and log in with our Twitter Account. Then we created an application (Sentiment Analysis/mzkarim). 
 
 Clicking on Create we´ll get redirected to a screen with all the OAuth setting of our new App. The application authentication pages look like following . 
-
-     ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/1.jpg?raw=true)
+![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/1.jpg?raw=true)  
 Then generate a token to get our required access token information.
-     ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/2.jpg?raw=true)
-
+    ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/2.jpg?raw=true)
 For data analysis we use R . Accessing twitter data  in R requires to install some packages. First we installed these packages and then set up twitter API to work on r environment. To do so we need to write the following codes in R .
       ![](https://github.com/Mzkarim/SentimentAnalysis/blob/master/Capstone%20project%20submission/3.jpg?raw=true)
 We have to replace "our consumerkey" and "our consumersecret" with the data provided on our app page on Twitter.
